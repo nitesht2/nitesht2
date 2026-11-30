@@ -4,7 +4,6 @@
 
 At Living Spaces, I run **30+ automated workflows**, build **BigQuery** data models, and integrate cross-platform analytics (Adobe Analytics, Placer.ai) into leadership-level insights across **40+ retail locations**.
 
-Open to **Analytics Engineer**, **Senior Data Analyst**, **Data Engineer**, and **AI/Automation Engineer** roles.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niteshtthapa/)
 [![Twitter](https://img.shields.io/badge/@NiteshTechAI-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/NiteshTechAI)
