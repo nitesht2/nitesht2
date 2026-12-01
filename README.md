@@ -2,7 +2,7 @@
 
 **Data and Analytics Engineer | Data Engineer | Building production data pipelines and AI-powered analytics**
 
-At Living Spaces, I run **30+ automated workflows**, build **BigQuery** data models, and integrate cross-platform analytics (Adobe Analytics, Placer.ai) into leadership-level insights across **40+ retail locations**.
+I build data pipelines, analytics models and AI tools. Right now I build AI automations full-time and test new AI tools for [Quadstar](https://quadstar.ai).
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niteshtthapa/)
@@ -49,12 +49,12 @@ At Living Spaces, I run **30+ automated workflows**, build **BigQuery** data mod
 
 ---
 
-### 💼 What I Do at Work
+### 💼 What I Do
 
-- **Analytics Engineering** — build and maintain BigQuery data models and Alteryx workflows powering cross-functional dashboards
-- **Data Analysis** — surface insights from Adobe Analytics, Placer.ai foot-traffic data, and campaign spend for leadership decisions
-- **Pipeline Automation** — manage 30+ automated data pipelines processing daily feeds across retail operations
-- **AI Proof-of-Concept** — building a Claude-powered analytics tool that surfaces declining-market insights for leadership
+- **Analytics Engineering**: BigQuery and dbt data models, plus automated workflows that feed dashboards
+- **Data Analysis**: turning web analytics, foot-traffic and campaign data into clear decisions
+- **Pipeline Automation**: scheduled pipelines that process daily data feeds
+- **AI Tools**: Claude-powered analytics agents, MCP servers and open-source tools
 
 ---
 
