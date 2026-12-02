@@ -15,7 +15,6 @@
 
 ## 💼 What I do
 
-- 📈 **Career path**: Data Analyst → Analytics Engineer → Data Engineer, now building AI agents on top of the data
 - 🧱 **Data engineering**: pipelines that run every day without anyone watching them (Python, SQL, BigQuery, dbt, Airflow, Airbyte, PostgreSQL, GCP)
 - 📊 **Analytics**: models and dashboards people actually use to decide things (SQL, Tableau, Adobe Analytics)
 - 🤖 **AI**: agents, MCP servers and automations built with Claude Code, the Claude API and Playwright, grounded in real data
