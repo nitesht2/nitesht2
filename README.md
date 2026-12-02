@@ -1,63 +1,52 @@
-# Hi, I'm Nitesh Thapa 👋
+# Nitesh Thapa, Data Engineer · Analytics Engineer · Data Analyst
 
-**Data and Analytics Engineer | Data Engineer | Building production data pipelines and AI-powered analytics**
-
-I build data pipelines, analytics models and AI tools. Right now I build AI automations full-time and test new AI tools for [Quadstar](https://quadstar.ai).
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niteshtthapa/)
-[![Twitter](https://img.shields.io/badge/@NiteshTechAI-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/NiteshTechAI)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nt004v@gmail.com)
+## 🚀 I build data pipelines, and AI agents and automations that do real work. Founder of [quadstar.ai](https://quadstar.ai)
 
 ---
 
-### 🛠️ Tech Stack
+## 🌐 Find me
 
-| Domain | Tools |
-|--------|-------|
-| **Data Engineering** | BigQuery, dbt, Airflow, Airbyte, Cloud Data Fusion, PostgreSQL, Alteryx |
-| **Cloud** | GCP (BigQuery, GCS, Cloud Data Fusion, Cloud Composer) |
-| **Languages** | Python, SQL, JavaScript/React |
-| **BI & Analytics** | Adobe Analytics, Placer.ai, Tableau |
-| **AI / LLM** | Claude API, OpenAI API, Gemini, Ollama, DeepSeek, LangChain, CrewAI |
-| **Automation** | Playwright, Scrapling, FFmpeg, MoviePy |
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+[![Website](https://img.shields.io/badge/Website-quadstar.ai-E79A33?logo=google-chrome&logoColor=white)](https://quadstar.ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niteshtthapa/)
+[![X](https://img.shields.io/badge/X-@NiteshTechAI-000000?logo=x&logoColor=white)](https://twitter.com/NiteshTechAI)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-D14836?logo=gmail&logoColor=white)](mailto:nt004v@gmail.com)
 
 ---
 
-### 📊 Featured Projects
+## 🛠️ Featured repositories
 
-| Project | What It Does | Stack |
-|---------|-------------|-------|
-| **[gcp-secure-employee-pipeline](https://github.com/nitesht2/gcp-secure-employee-pipeline)** | Production GCP pipeline with PII protection (salary masking, SHA-256 hashing), daily Airflow orchestration, and Tableau dashboards | Python, GCS, Cloud Data Fusion, BigQuery, Airflow, Tableau |
-| **[crypto-etl-pipeline](https://github.com/nitesht2/crypto-etl-pipeline)** | End-to-end ETL extracting live crypto data from CoinGecko, transforming with pandas, loading into PostgreSQL with Airflow scheduling | Python, PostgreSQL, Airflow, pandas |
-| **[bigstar-data-pipeline](https://github.com/nitesht2/bigstar-data-pipeline)** | End-to-end ELT pipeline: Postgres → Airbyte → BigQuery → dbt with full data modeling layer | Postgres, Airbyte, BigQuery, dbt |
-| **[Bellabeat-Case-Study](https://github.com/nitesht2/Bellabeat-Case-Study)** | End-to-end data-analysis case study on Fitbit usage — cleaning, sleep & activity analysis, and marketing recommendations in Python | Python, pandas, matplotlib |
-| **[Marketing-Promotional-Impact-Analysis](https://github.com/nitesht2/Marketing-Promotional-Impact-Analysis)** | Interactive Tableau dashboard measuring promotional impact on 2017 sales — cross-filtered KPIs for marketing decisions | Tableau, Excel |
-| **[second-brain-ai](https://github.com/nitesht2/second-brain-ai)** | Always-on AI agent that reads articles, videos, and tweets into a self-organizing Obsidian wiki you query in plain English — runs 24/7 on a VPS for ~$8–15/mo | Python, Hermes Agent, DeepSeek, Obsidian |
-| **[marketing-intelligence-agent](https://github.com/nitesht2/marketing-intelligence-agent)** | Web-based AI analyst answering natural-language questions about campaigns, stores, and demographics — grounded in data, never invents numbers | Node.js, Express, Claude API |
-| **[yt-researcher](https://github.com/nitesht2/yt-researcher)** | Python CLI that fetches YouTube transcripts as clean Markdown/JSON. Zero API keys, one dependency | Python, argparse |
+**Data engineering**
+- **[bigstar-data-pipeline](https://github.com/nitesht2/bigstar-data-pipeline)**: ELT from Postgres through Airbyte into BigQuery, modeled and tested with dbt (staging, dimensions, facts)
+- **[gcp-secure-employee-pipeline](https://github.com/nitesht2/gcp-secure-employee-pipeline)**: daily GCP pipeline that masks salaries and hashes passwords before BigQuery, orchestrated by Airflow
+- **[crypto-etl-pipeline](https://github.com/nitesht2/crypto-etl-pipeline)**: Python ETL from CoinGecko into PostgreSQL, scheduled by an Airflow DAG
 
-*Also built: [baagchal](https://github.com/nitesht2/baagchal) — a browser PWA of the traditional Nepali strategy board game ([play it live](https://nitesht2.github.io/baagchal/)).*
+**AI agents and tools**
+- **[marketing-intelligence-agent](https://github.com/nitesht2/marketing-intelligence-agent)**: chat agent that answers marketing analytics questions, grounded in the data so it never invents numbers
+- **[quadstar-deals-mcp](https://github.com/nitesht2/quadstar-deals-mcp)**: agentic deal pipeline as an MCP server: scrape, score, write copy and schedule posts, with a human approving each one
+- **[second-brain-ai](https://github.com/nitesht2/second-brain-ai)**: an AI-maintained Obsidian wiki that reads articles, videos and bookmarks, running on an always-on server
+- **[swor](https://github.com/nitesht2/swor)**: offline voice dictation for macOS, with Whisper running locally on Apple Silicon
 
----
+**Data analysis**
+- **[Bellabeat-Case-Study](https://github.com/nitesht2/Bellabeat-Case-Study)**: smart-device usage analysis turned into a marketing strategy, in Python
+- **[Marketing-Promotional-Impact-Analysis](https://github.com/nitesht2/Marketing-Promotional-Impact-Analysis)**: Tableau dashboard measuring how promotions moved sales
 
-### 💼 What I Do
-
-- **Analytics Engineering**: BigQuery and dbt data models, plus automated workflows that feed dashboards
-- **Data Analysis**: turning web analytics, foot-traffic and campaign data into clear decisions
-- **Pipeline Automation**: scheduled pipelines that process daily data feeds
-- **AI Tools**: Claude-powered analytics agents, MCP servers and open-source tools
+*Just for fun: [baagchal](https://github.com/nitesht2/baagchal), the traditional Nepali board game (4 tigers vs 20 goats), [playable in your browser](https://nitesht2.github.io/baagchal/).*
 
 ---
 
-### 🚀 Also Building
+## 💼 What I do
 
-Beyond open-source, I run several private projects: an **algorithmic trading bot** (EMA-cloud strategy, paper trading via Alpaca), a **multi-agent AI orchestration system** (research + content + analysis agents), and **AI content pipelines** that have published 25+ automated videos. Happy to walk through any of them.
+- 📈 **Career path**: Data Analyst → Analytics Engineer → Data Engineer, now building AI agents on top of the data
+- 🧱 **Data engineering**: pipelines that run every day without anyone watching them (BigQuery, dbt, Airflow, Airbyte, GCP)
+- 📊 **Analytics**: models and dashboards people actually use to decide things (SQL, Tableau, Adobe Analytics)
+- 🤖 **AI**: agents, MCP servers and automations built with Claude Code, grounded in real data
+
+---
+
+## 🧰 Stack
+
+Python · SQL · BigQuery · dbt · Airflow · Airbyte · PostgreSQL · GCP · Tableau · Claude API · MCP · Playwright
+
+---
+
+*Last updated: December 2026*
