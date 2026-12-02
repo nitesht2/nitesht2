@@ -1,4 +1,4 @@
-# Nitesh Thapa, Data Engineer · Analytics Engineer · Data Analyst
+# Nitesh Thapa, Analytics/AI Engineer
 
 ## 🚀 I build data pipelines, and AI agents and automations that do real work. Founder of [quadstar.ai](https://quadstar.ai)
 
