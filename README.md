@@ -1,8 +1,8 @@
 # Hi, I'm Nitesh Thapa 👋
 
-**Data and Analytics Engineer | Data Engineer | Building production data pipelines and AI-powered analytics**
+**Data Engineer · Analytics Engineer · Data Analyst · Building AI agents and automations that do real work**
 
-I build data pipelines, analytics models and AI tools. Right now I build AI automations full-time and test new AI tools for [Quadstar](https://quadstar.ai).
+I build production data pipelines and analytics models, and AI agents and automations on top of them. I started as a data analyst, so I build for the people who use the numbers. Founder of [quadstar.ai](https://quadstar.ai).
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niteshtthapa/)
