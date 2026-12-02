@@ -13,27 +13,6 @@
 
 ---
 
-## 🛠️ Featured repositories
-
-**Data engineering**
-- **[bigstar-data-pipeline](https://github.com/nitesht2/bigstar-data-pipeline)**: ELT from Postgres through Airbyte into BigQuery, modeled and tested with dbt (staging, dimensions, facts)
-- **[gcp-secure-employee-pipeline](https://github.com/nitesht2/gcp-secure-employee-pipeline)**: daily GCP pipeline that masks salaries and hashes passwords before BigQuery, orchestrated by Airflow
-- **[crypto-etl-pipeline](https://github.com/nitesht2/crypto-etl-pipeline)**: Python ETL from CoinGecko into PostgreSQL, scheduled by an Airflow DAG
-
-**AI agents and tools**
-- **[marketing-intelligence-agent](https://github.com/nitesht2/marketing-intelligence-agent)**: chat agent that answers marketing analytics questions, grounded in the data so it never invents numbers
-- **[quadstar-deals-mcp](https://github.com/nitesht2/quadstar-deals-mcp)**: agentic deal pipeline as an MCP server: scrape, score, write copy and schedule posts, with a human approving each one
-- **[second-brain-ai](https://github.com/nitesht2/second-brain-ai)**: an AI-maintained Obsidian wiki that reads articles, videos and bookmarks, running on an always-on server
-- **[swor](https://github.com/nitesht2/swor)**: offline voice dictation for macOS, with Whisper running locally on Apple Silicon
-
-**Data analysis**
-- **[Bellabeat-Case-Study](https://github.com/nitesht2/Bellabeat-Case-Study)**: smart-device usage analysis turned into a marketing strategy, in Python
-- **[Marketing-Promotional-Impact-Analysis](https://github.com/nitesht2/Marketing-Promotional-Impact-Analysis)**: Tableau dashboard measuring how promotions moved sales
-
-*Just for fun: [baagchal](https://github.com/nitesht2/baagchal), the traditional Nepali board game (4 tigers vs 20 goats), [playable in your browser](https://nitesht2.github.io/baagchal/).*
-
----
-
 ## 💼 What I do
 
 - 📈 **Career path**: Data Analyst → Analytics Engineer → Data Engineer, now building AI agents on top of the data
